@@ -1,0 +1,46 @@
+2026-05-16 10:23:50 | INFO     | root:344 | Logging initialized: level=INFO, file=logs/Hola Mundo Agent-tool.log
+2026-05-16 10:23:50 | INFO     | runner_shared.tracing.setup:68 | Tracing: JSONL output at observability/traces.jsonl
+2026-05-16 10:23:50 | INFO     | runner_shared.tracing.setup:73 | Tracing: MongoDB output to mdb_agentic_store.traces
+2026-05-16 10:23:50 | WARNING  | runner_shared.tracing.setup:98 | No instrumentor hook registered. Framework SDK should call register_instrumentor() to enable tracing.
+2026-05-16 10:23:50 | INFO     | runner_shared.tracing.setup:83 | Tracing enabled for 'Hola Mundo Agent'
+2026-05-16 10:23:50 | INFO     | runner_shared.runtime:291 | Tracing enabled
+2026-05-16 10:23:50 | INFO     | runner_shared.runtime:180 | TenantRuntime initialized: mode=tool, app=Hola Mundo Agent
+2026-05-16 10:23:50 | INFO     | runner_shared.tracing.setup:94 | Framework instrumentation enabled
+2026-05-16 10:23:50 | INFO     | runner_shared.runtime:1110 | Graph builder registered
+2026-05-16 10:23:50 | INFO     | runner_shared.runtime:1174 | listener bind resolved: host='0.0.0.0' port=8002
+2026-05-16 10:23:50 | INFO     | runner_shared.server.base:283 | Starting tool server on 0.0.0.0:8002
+2026-05-16 10:23:50 | INFO     | runner_shared.server.base:170 | Starting tool server...
+2026-05-16 10:23:50 | INFO     | runner_shared.server.tool:152 | Deep-agent built-in tools NOT registered (features.deep_agent is off in agent.yaml).
+2026-05-16 10:23:50 | INFO     | runner_shared.server.tool:158 | Registered tools: ['get_current_date', 'save_user_info', 'recall_user_info']
+2026-05-16 10:23:51 | INFO     | agent_hola_mundo_agent.main:35 | Building Hola Mundo Agent graph
+2026-05-16 10:23:51 | INFO     | agent_hola_mundo_agent.llm:47 | Using OpenAI LLM: gpt-5.4-mini
+2026-05-16 10:23:51 | WARNING  | magenta_sdklanggraph.runtime:1096 | app.checkpointer() called in tool mode; checkpointing is managed by the platform in non-AER modes — returning None
+2026-05-16 10:23:51 | INFO     | runner_shared.server.tool:192 | LLM factory registered from user entrypoint
+2026-05-16 10:23:51 | INFO     | runner_shared.server.base:172 | Tool server started
+2026-05-16 10:26:41 | INFO     | openai._base_client:1740 | Retrying request to /chat/completions in 0.432808 seconds
+2026-05-16 10:26:41 | INFO     | openai._base_client:1740 | Retrying request to /chat/completions in 0.924380 seconds
+2026-05-16 10:34:13 | INFO     | runner_shared.server.base:175 | Shutting down tool server...
+2026-05-16 10:34:13 | INFO     | runner_shared.server.base:177 | Tool server stopped
+2026-05-16 10:34:23 | INFO     | root:344 | Logging initialized: level=INFO, file=logs/Hola Mundo Agent-tool.log
+2026-05-16 10:34:23 | INFO     | runner_shared.tracing.setup:68 | Tracing: JSONL output at observability/traces.jsonl
+2026-05-16 10:34:23 | INFO     | runner_shared.tracing.setup:73 | Tracing: MongoDB output to mdb_agentic_store.traces
+2026-05-16 10:34:23 | WARNING  | runner_shared.tracing.setup:98 | No instrumentor hook registered. Framework SDK should call register_instrumentor() to enable tracing.
+2026-05-16 10:34:23 | INFO     | runner_shared.tracing.setup:83 | Tracing enabled for 'Hola Mundo Agent'
+2026-05-16 10:34:23 | INFO     | runner_shared.runtime:291 | Tracing enabled
+2026-05-16 10:34:23 | INFO     | runner_shared.runtime:180 | TenantRuntime initialized: mode=tool, app=Hola Mundo Agent
+2026-05-16 10:34:23 | INFO     | runner_shared.tracing.setup:94 | Framework instrumentation enabled
+2026-05-16 10:34:23 | INFO     | runner_shared.runtime:1110 | Graph builder registered
+2026-05-16 10:34:23 | INFO     | runner_shared.runtime:1174 | listener bind resolved: host='0.0.0.0' port=8002
+2026-05-16 10:34:23 | INFO     | runner_shared.server.base:283 | Starting tool server on 0.0.0.0:8002
+2026-05-16 10:34:23 | INFO     | runner_shared.server.base:170 | Starting tool server...
+2026-05-16 10:34:23 | INFO     | runner_shared.server.tool:152 | Deep-agent built-in tools NOT registered (features.deep_agent is off in agent.yaml).
+2026-05-16 10:34:23 | INFO     | runner_shared.server.tool:158 | Registered tools: ['get_current_date', 'save_user_info', 'recall_user_info']
+2026-05-16 10:34:23 | INFO     | agent_hola_mundo_agent.main:35 | Building Hola Mundo Agent graph
+2026-05-16 10:34:23 | INFO     | agent_hola_mundo_agent.llm:47 | Using OpenAI LLM: gpt-5.4-mini
+2026-05-16 10:34:23 | WARNING  | magenta_sdklanggraph.runtime:1096 | app.checkpointer() called in tool mode; checkpointing is managed by the platform in non-AER modes — returning None
+2026-05-16 10:34:23 | INFO     | runner_shared.server.tool:192 | LLM factory registered from user entrypoint
+2026-05-16 10:34:23 | INFO     | runner_shared.server.base:172 | Tool server started
+2026-05-16 10:36:45 | INFO     | runner_shared.utils:365 | ----------------------------------------
+2026-05-16 10:36:45 | INFO     | runner_shared.utils:462 | TOOL_POD: Step 0 - recall_user_info
+2026-05-16 10:36:47 | INFO     | runner_shared.utils:365 | ----------------------------------------
+2026-05-16 10:36:47 | INFO     | runner_shared.utils:462 | TOOL_POD: Step 0 - get_current_date

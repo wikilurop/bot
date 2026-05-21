@@ -1,0 +1,56 @@
+2026-05-16 10:23:26 | INFO     | root:344 | Logging initialized: level=INFO, file=logs/Agent-memory-server.log
+2026-05-16 10:23:26 | INFO     | runner_shared.tracing.setup:68 | Tracing: JSONL output at observability/traces.jsonl
+2026-05-16 10:23:26 | INFO     | runner_shared.tracing.setup:73 | Tracing: MongoDB output to mdb_agentic_store.traces
+2026-05-16 10:23:26 | WARNING  | runner_shared.tracing.setup:98 | No instrumentor hook registered. Framework SDK should call register_instrumentor() to enable tracing.
+2026-05-16 10:23:26 | INFO     | runner_shared.tracing.setup:83 | Tracing enabled for 'Agent'
+2026-05-16 10:23:26 | INFO     | runner_shared.runtime:291 | Tracing enabled
+2026-05-16 10:23:26 | INFO     | runner_shared.runtime:180 | TenantRuntime initialized: mode=memory-server, app=Agent
+2026-05-16 10:23:28 | INFO     | runner_shared.server.memory:74 | Creating MemoryEngine...
+2026-05-16 10:23:28 | INFO     | runner_shared.server.mongomem_impl.main:61 | Initializing MemoryEngine: uri_hash=2133, db_name=agentic_memory, embedding_dimension=1024
+2026-05-16 10:23:28 | INFO     | runner_shared.server.mongomem_impl.main:88 | VOYAGE_API_KEY not set, embeddings will not be available
+2026-05-16 10:23:28 | INFO     | mongomem_core.storage.connection:66 | Successfully connected to MongoDB (clients cached: 1)
+2026-05-16 10:23:28 | INFO     | runner_shared.server.mongomem_impl.main:106 | Bootstrapping database
+2026-05-16 10:23:28 | INFO     | mongomem_core.engine.base:268 | Bootstrapping database (ensure_search_indexes=True, wait_for_indexes_ready=False)
+2026-05-16 10:23:28 | INFO     | mongomem_core.storage.bootstrap:302 | Created 7 indexes on collection memory_short_term: st_session_time, st_promotion_query, st_fetch_private_user, st_fetch_shared_group, st_turn_sequence_ordering, st_session_agent_time, st_embedding_backlog
+2026-05-16 10:23:28 | INFO     | mongomem_core.storage.bootstrap:302 | Created 9 indexes on collection memory_semantic: sem_label_org, sem_extraction_idempotency, sem_org_updated_at, sem_private_user_updated, sem_shared_group_updated, sem_entity_ids_rbac_time, sem_publishing_compound, sem_lineage_latest_unique, sem_embedding_backlog
+2026-05-16 10:23:28 | INFO     | mongomem_core.storage.bootstrap:302 | Created 10 indexes on collection memory_episodic: epi_private_user_scope, epi_shared_group_scope, epi_org_temporal_base, epi_session_timestamp_range, epi_session_snapshot_unique, epi_tags_temporal, epi_extraction_idempotency, epi_entity_ids_rbac_time, epi_publishing_compound, epi_embedding_backlog
+2026-05-16 10:23:28 | INFO     | mongomem_core.storage.bootstrap:302 | Created 7 indexes on collection memory_snapshot: snap_ttl, snap_session_org_time, snap_celery_cleanup, snap_session_boundary_unique, snap_deferred_embedding, snap_org_user_time, snap_embedding_backlog
+2026-05-16 10:23:28 | INFO     | mongomem_core.storage.bootstrap:302 | Created 6 indexes on collection memory_taxonomic: tax_domain_term_org, tax_domain_scope_query, tax_org_updated_at, tax_extraction_idempotency, tax_publishing_compound, tax_embedding_backlog
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 8 indexes on collection memory_procedural: proc_procedure_org, proc_org_visibility_time, proc_private_user_updated, proc_shared_group_updated, proc_publishing_compound, proc_lineage_latest_unique, proc_embedding_backlog, proc_tags
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 3 indexes on collection memory_user_context: mem_user_context_unique, mem_user_context_user_org_ts, mem_user_context_group_org_ts
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 6 indexes on collection memory_sessions: sessions_session_org_unique, sessions_user_org_activity, sessions_org_status_activity, sessions_agent_org_activity, sessions_visibility_group_org_activity, sessions_org_created
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 3 indexes on collection memory_persona: persona_id_org, persona_org_visibility, persona_user_org
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 4 indexes on collection memory_pooled_registry: mp_group, mp_members, mp_linked_agent_org, mp_group_type
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 8 indexes on collection entities: shard_key, org_slug_unique, email_lookup, rbac_private, rbac_shared, type_recency, alias_lookup, gazetteer_warmup
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 5 indexes on collection entity_profiles: shard_key, primary_lookup, works_at_index, size_monitor, rbac_recency
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 5 indexes on collection entity_edges: forward_traversal, backward_traversal, edge_unique, rbac_quality, predicate_quality
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 6 indexes on collection facts: hot_path_current_temporal, rbac_temporal_confidence, idempotency, idx_conflicts_by_entity_predicate, idx_temporal_overlap_detection, facts_current_lookup
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 2 indexes on collection facts_archive: bucket_lookup, retention_policy
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 3 indexes on collection entity_search: primary, rbac_filter, freshness
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 2 indexes on collection session_counters: session_counters_unique, session_counters_cleanup
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 4 indexes on collection internal_state: session_org_agent_unique, org_updated, updated_at_asc, org_promotion_pending
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:302 | Created 5 indexes on collection extraction_pending: org_status_type, org_user_status, org_group_status, source_id, ttl_expires_at
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index proc_embedding_vector_index on collection memory_procedural
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index epi_embedding_vector_index on collection memory_episodic
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index sem_embedding_vector_index on collection memory_semantic
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index snap_embedding_vector_index on collection memory_snapshot
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index tax_embedding_vector_index on collection memory_taxonomic
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index snap_text_search_index on collection memory_snapshot
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index proc_text_search_index on collection memory_procedural
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index epi_text_search_index on collection memory_episodic
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index sem_text_search_index on collection memory_semantic
+2026-05-16 10:23:29 | INFO     | mongomem_core.storage.bootstrap:524 | Created search index tax_text_search_index on collection memory_taxonomic
+2026-05-16 10:23:29 | INFO     | mongomem_core.engine.base:288 | Database bootstrap completed successfully
+2026-05-16 10:23:29 | INFO     | runner_shared.server.mongomem_impl.main:109 | Database bootstrap complete
+2026-05-16 10:23:29 | INFO     | runner_shared.server.mongomem_impl.main:114 | MemoryEngine initialized successfully
+2026-05-16 10:23:29 | INFO     | runner_shared.server.memory:77 | Creating MongoMemWorker...
+2026-05-16 10:23:29 | WARNING  | runner_shared.server.mongomem_impl.main:257 | No embedder available (VOYAGE_API_KEY not set) - extraction pipeline disabled
+2026-05-16 10:23:29 | WARNING  | runner_shared.server.memory:80 | MongoMemWorker not created (no embedder or LLM) — /api/v1/worker/process will return 204
+2026-05-16 10:23:29 | INFO     | runner_shared.server.memory:85 | Memory engine initialized successfully
+2026-05-16 10:23:29 | INFO     | runner_shared.runtime:1174 | listener bind resolved: host='0.0.0.0' port=8081
+2026-05-16 10:23:29 | INFO     | runner_shared.server.memory:132 | Registered all mongomem routes with /api/v1 prefix
+2026-05-16 10:23:29 | INFO     | runner_shared.server.base:283 | Starting memory-server server on 0.0.0.0:8081
+2026-05-16 10:23:29 | INFO     | runner_shared.server.base:170 | Starting memory-server server...
+2026-05-16 10:23:29 | INFO     | runner_shared.server.memory:136 | Memory server starting up...
+2026-05-16 10:23:29 | INFO     | runner_shared.server.memory:140 | Memory server ready
+2026-05-16 10:23:29 | INFO     | runner_shared.server.base:172 | Memory-Server server started
